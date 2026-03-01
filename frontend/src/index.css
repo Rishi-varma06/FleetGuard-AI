@@ -1,0 +1,8 @@
+/* Reset index.css to avoid Vite default styles messing up custom layouts */
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
